@@ -3,13 +3,12 @@
 ___Barman Robotisé Révolutionnaire de l'Université de Sherbrooke___
 _(Revolutionary Bartender robot of Sherbrooke's University)_
 
-To join this projet on waffle.io: https://waffle.io/thec2511/BARUS/join
 
 Welcome to Barus!
 
 This is an open source project realized by students at the bachelor's degree in robotics engineering from the University of Sherbrooke, Quebec.
 
-The project involves designing a bartender robot to prepare drinks at parties!
+The project involves designing a **bartender robot to prepare drinks at parties**!
 
 Our project is fully open source. You will find attached our codes and the 3D modeling of the robot in SolidWorks.
 
