@@ -2,7 +2,7 @@
 
 **For the OpenCR board:**
 
-* OpenCR documentation:
+* OpenCR Documentation:
 
   http://emanual.robotis.com/docs/en/parts/controller/opencr10/#examples   
 * DynamixelWorkbench Examples:
