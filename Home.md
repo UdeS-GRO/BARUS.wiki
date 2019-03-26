@@ -15,22 +15,22 @@ Our project is fully open source. You will find attached our **codes** and the *
 **Material used** for this project:
 
 * An OpenCR board;
-* A RaspberryPi 3;
-* 2 Dynamixel motors XL430-W250-T
-* 1 Dynamixel motor XM430-W350-T
+* 2 Dynamixel motors XL430-W250-T;
+* 1 Dynamixel motor XM430-W350-T;
+* We use the user interface on a PC.
 
 **Software**:
 
 * SolidWorks 2018
 * Arduino.ide
 * Matlab (to model the robot mathematically)
-* wxpython
+* wxpython (for the interface)
 
 **Library used for the OpenCR board** (to use Dynamixel Motors):
 
 * DynamixelWorkbench: http://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_workbench/#opencr-and-opencm-tutorials   
 
-More information on the OpenCR board: http://emanual.robotis.com/docs/en/parts/controller/opencr10/#examples  
+_More information on the OpenCR board: http://emanual.robotis.com/docs/en/parts/controller/opencr10/#examples_
 
 **Content of the project:**
 
@@ -40,7 +40,9 @@ More information on the OpenCR board: http://emanual.robotis.com/docs/en/parts/c
 
 * Barus_Rpi_Code:
 
-   This code is for the RaspberryPi. It is used to send commands to the OpenCR board.
+   this code was initially used on raspberry pi, but now it is used on PC. It includes the communication between OpenCR and PC, _the code for the user interface_ and the main code.
+
+   Note: the code for the interface will be added soon
    
 * CAD:
 
