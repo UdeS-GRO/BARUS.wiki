@@ -26,12 +26,6 @@ Our project is fully open source. You will find attached our **codes** and the *
 * Matlab (to model the robot mathematically)
 * wxpython (for the interface)
 
-**Library used for the OpenCR board** (to use Dynamixel Motors):
-
-* DynamixelWorkbench: http://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_workbench/#opencr-and-opencm-tutorials   
-
-_More information on the OpenCR board: http://emanual.robotis.com/docs/en/parts/controller/opencr10/#examples_
-
 **Content of the project:**
 
 * Barus_OpenCR_Code: 
