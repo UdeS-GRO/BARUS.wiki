@@ -10,31 +10,29 @@ This is an open source project realized by students at the bachelor's degree in 
 
 The project involves designing a **bartender robot to prepare drinks at parties**!
 
-Our project is fully open source. You will find attached our codes and the 3D modeling of the robot in SolidWorks.
+Our project is fully open source. You will find attached our **codes** and the **3D modeling** of the robot in SolidWorks.
 
-Material used for this project:
+**Material used** for this project:
 
 * An OpenCR board;
 * A RaspberryPi 3;
 * 2 Dynamixel motors XL430-W250-T
 * 1 Dynamixel motor XM430-W350-T
 
-Software:
+**Software**:
 
 * SolidWorks 2018
 * Arduino.ide
 * Matlab (to model the robot mathematically)
 * wxpython
 
-Lib
-
-rary used for the OpenCR board (to use Dynamixel Motors):
+**Library used for the OpenCR board** (to use Dynamixel Motors):
 
 * DynamixelWorkbench: http://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_workbench/#opencr-and-opencm-tutorials   
 
 More information on the OpenCR board: http://emanual.robotis.com/docs/en/parts/controller/opencr10/#examples  
 
-Content of the project:
+**Content of the project:**
 
 * Barus_OpenCR_Code: 
 
