@@ -5,7 +5,7 @@
 * OpenCR documentation:
 
   http://emanual.robotis.com/docs/en/parts/controller/opencr10/#examples   
-* DynamixelWorkbench:
+* DynamixelWorkbench Examples:
 
   http://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_workbench/#opencr-and-opencm-tutorials
 * Install drivers for OpenCR Board: 
