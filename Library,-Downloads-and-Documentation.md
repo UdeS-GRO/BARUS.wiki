@@ -6,5 +6,8 @@
 
 
 **For the user Interface:**
+
+* WXPython Documentation: https://wxpython.org/Phoenix/docs/html/  
 * Install pip on a windows PC: https://www.youtube.com/watch?v=AVCcFyYynQY    
 * Install WXPython: https://wxpython.org/pages/downloads/index.html 
+
