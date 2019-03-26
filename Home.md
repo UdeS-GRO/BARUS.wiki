@@ -1,4 +1,4 @@
-**# Welcome to the BARUS wiki!**
+# **Welcome to the BARUS wiki!**
 
 ___Barman Robotisé Révolutionnaire de l'Université de Sherbrooke___
 (Revolutionary Bartender robot of Sherbrooke's University)
