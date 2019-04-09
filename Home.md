@@ -31,9 +31,8 @@ Our project is fully open source. You will find in this repository our **code** 
 
 * Barus_Rpi_Code:
 
-   this code was initially used on raspberry pi, but now it is used on PC. It includes the communication between OpenCR and PC, _the code for the user interface_ and the main code.
+   this code was initially used on raspberry pi, but now it is used on PC. It includes the communication between OpenCR and PC, the code for the user interface and the main code.
 
-   Note: the code for the interface will be added soon
    
 * CAD:
 
