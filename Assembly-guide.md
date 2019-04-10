@@ -28,9 +28,15 @@ In the project repository, grab the following files located at BARUS\CAD\Bluepri
 All the laser cut parts used to build the robot fit in 2x 16" x 24" ABS sheets (the second one is half full). Put the .svg files on a USB key and ajust the laser cutting machine parameters before starting the process. We suggest that you start by the second sheet, because it takes less time to cut compared to sheet #1 and you will be able to see if your settings are correctly adjusted. Be sure to double chef is the plastic sheet is correctly placed on the machine bed (must be in the top corner) as there will not be much space left on the outer sides of the sheet. For some of our pieces, the laser did not get trough the 1/4" thickness, so we also suggest to set the laser power accordingly or to set the number of times the laser get over the same area to 2. For the .DXF to .SVG conversion, we used [Inkscape](https://inkscape.org/), a free software used widely for vectorial drawings.
 
 # Part II: Component assembly
-
+You should open BARUS.SLDASM to visualise the final assembly while building the robot.
 ## Sub-Part 1: Axis 1 - Robot base
-
+### Step 1: Glue 2x hex inside supports per hex side walls and repeat for each 6 hex side walls
+![](https://imgur.com/rQXWrq0)
+### Step 2: 
+### Step 3: 
+### Step 4: 
+### Step 5: 
+### Step 6: 
 ## Sub-Part 2: Axis 2 - Vertical
 
 ## Sub-Part 3: Axis 3 - 4 bar mecanism and gripper
