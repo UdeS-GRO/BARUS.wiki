@@ -9,12 +9,13 @@ To craft the parts to assemble the robot bartender, you will need the following:
 For the ABS sheets, you may use any color and any texture. In this guide, we will use black textured ABS. If you struggle to find 16" x 24" sheets, you can always use a bigger one that fit on your laser cutting machine. If you decide to use smaller sheets, you will need to manually add all the laser cut parts to new drawings to accomodate their size.
 
 ## Sub-Part 2: Printing
-In the project repository, grab the following files located at BARUS\CAD\Blueprints\3D Print:
-* Coupleur 1
-* Coupleur 2
-* Support moteur 1
-* Support moteur 2
-* Pinces
+In the project repository, grab the following files located at BARUS\CAD\Blueprints\3D Print and slice them:
+* Base_Gear Coupling.STL
+* Base_Gear Coupling.STL or Arm1_Gear Coupling.STL (see step 18)
+* Base - Motor support.STL
+* Support_moteur_vertical.STL
+* Gripper_L_FINAL_STL.STL
+* Gripper_R_FINAL_STL.STL
 
 We suggest you set the filling for the coupling parts to 100% as those pieces are small and won't resist a great load if the infill is too low. That's it!
  
