@@ -28,35 +28,58 @@ In the project repository, grab the following files located at BARUS\CAD\Bluepri
 All the laser cut parts used to build the robot fit in 2x 16" x 24" ABS sheets (the second one is half full). Put the .svg files on a USB key and ajust the laser cutting machine parameters before starting the process. We suggest that you start by the second sheet, because it takes less time to cut compared to sheet #1 and you will be able to see if your settings are correctly adjusted. Be sure to double chef is the plastic sheet is correctly placed on the machine bed (must be in the top corner) as there will not be much space left on the outer sides of the sheet. For some of our pieces, the laser did not get trough the 1/4" thickness, so we also suggest to set the laser power accordingly or to set the number of times the laser get over the same area to 2. For the .DXF to .SVG conversion, we used [Inkscape](https://inkscape.org/), a free software used widely for vectorial drawings.
 
 # Part II: Component assembly
-You should open BARUS.SLDASM to visualise the final assembly while building the robot.
+You should open BARUS.SLDASM to visualise the final assembly while building the robot. The glue mentionned in this assembly is ABS cement. You are free to use any other glue, but ABS cement works best. The usual color for this cement is yellow and you will find it in any hardware store that sells piping needs.
+
 ## Sub-Part 1: Axis 1 - Robot base
 ### Step 1: Glue 2x hex inside supports per hex side walls and repeat for each 6 hex side walls
 ![](https://i.imgur.com/VIjEEI7.png)
+
 ### Step 2: Glue all 6 sub-assemblies on the base plate
-
+![](https://i.imgur.com/Vw2N5LH.png)
 ### Step 3: Screw one large bearing to the inner side of each hex assemblies
-
+![](https://i.imgur.com/KFBPIYV.png)
 ### Step 4: Glue 4 round plastic puck together. Repeat 4 times, then glue a 4 puck stack to each corners underneath the robot base
-
+![](https://i.imgur.com/2ThNLif.png)
 ### Step 5: Screw one bearing hub to the center of the base
-
+![]()
 ### Step 6: Screw a screw set hub to the small base gear
-
+![]()
 ### Step 7: Screw the coupling to the motor plate, then screw the gear assembly on the coupling. Let loose to adjust later.
-### Step 8: Screw the motor to the motor support (holes on the long side), and then screw the support on the base.
-
+### Step 8: Screw the **XL-430** motor to the motor support (holes on the long side), and then screw the support on the base.
+![]()
 ### Step 9 (optionnal): Drill holes and install the Open-CR board under the base.
-
-First, we planned to set the micro-controller on the side, but if you want you could drill holes under the robot and install the Open CR under the base.
+![]()
+First, we planned to set the micro-controller on the side, but if you want you could drill holes under the robot and install the Open CR under the base as there is just enough space for it.
 
 ## Sub-Part 2: Axis 2 - Vertical arm
-### Step 10:
- 
-### Step 10:
 
-### Step 10:
-### Step 10:
-### Step 10:
+### Step 10: Glue the two flange with the web
+![](https://i.imgur.com/KMnTFk9.png)
+Make sure to apply glue on every surfaces who are in contact with each other.
+ 
+### Step 11: Glue the two shaft support on the flanges
+![](https://i.imgur.com/rQSyV0W.png)
+
+### Step 12: Glue the assembly on the large base gear
+![](https://i.imgur.com/5a8dHxP.png)
+### Step 13: Screw a screw set hub under the large gear and run a 4" shaft through it. Secure the shaft using the screw on the screw set hub
+![](https://i.imgur.com/hZFMEKe.png)
+
+### Step 14: Attach the two shaft plates on the web to secure the shaft even more and to hide it
+![](https://i.imgur.com/KeHUGzO.png)
+### Step 15: Insert the shaft in the bearing hub at the center of the robot base
+![](https://i.imgur.com/u9QKErz.png)
+The gear should roll on the 6 large bearings screwed in the hex sides.
+
+### Step 16: Adjust the base motor support to have a good connexion between the two base gears
+![](https://i.imgur.com/HSKOMJF.png)
+The theets should be not too far, but not too close either. Test the movement transmission before securing the motor support.
+
+### Step 17: Screw the **XM-430** to the other motor support (holes on the short side) and loosely screw the motor support on the web
+![](https://i.imgur.com/geXAyXt.png)
+### Step 18: Repeat step 6 and 7 for the smallest gear
+![](https://i.imgur.com/vHrL4Ze.png)
+Optionnaly, we developped a stronger coupler that you can use to replace the standard one. It requires an extra screw set hub and a 2" shaft. Here is a picture of it installed. 
+![]()
 ## Sub-Part 3: Axis 3 - 4 bar mecanism and gripper
 
-## Sub-Part 4: Motors and electronics
