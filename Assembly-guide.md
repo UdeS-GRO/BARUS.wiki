@@ -31,7 +31,7 @@ All the laser cut parts used to build the robot fit in 2x 16" x 24" ABS sheets (
 You should open BARUS.SLDASM to visualise the final assembly while building the robot.
 ## Sub-Part 1: Axis 1 - Robot base
 ### Step 1: Glue 2x hex inside supports per hex side walls and repeat for each 6 hex side walls
-![](https://imgur.com/rQXWrq0)
+![](https://imgur.com/VIjEEI7)
 ### Step 2: 
 ### Step 3: 
 ### Step 4: 
