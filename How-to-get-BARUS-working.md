@@ -18,5 +18,7 @@ The title says it all ;)
 ## 5. Launch the interface
 With your Python IDE, run the interface: _BARUS -> BARUS_CODE -> BARUS_COMPUTER_CODE -> Barus_Interface_ULTIMATE.py_
 
+**Note: The interface will not run if the Open CR is not connected to the computer.**
+
 ## 6. Enjoy your drinks!
 Move the robot and create new recipes! Have fun and remember: don't drink and drive!
