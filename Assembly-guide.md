@@ -32,13 +32,31 @@ You should open BARUS.SLDASM to visualise the final assembly while building the 
 ## Sub-Part 1: Axis 1 - Robot base
 ### Step 1: Glue 2x hex inside supports per hex side walls and repeat for each 6 hex side walls
 ![](https://i.imgur.com/VIjEEI7.png)
-### Step 2: 
-### Step 3: 
-### Step 4: 
-### Step 5: 
-### Step 6: 
-## Sub-Part 2: Axis 2 - Vertical
+### Step 2: Glue all 6 sub-assemblies on the base plate
 
+### Step 3: Screw one large bearing to the inner side of each hex assemblies
+
+### Step 4: Glue 4 round plastic puck together. Repeat 4 times, then glue a 4 puck stack to each corners underneath the robot base
+
+### Step 5: Screw one bearing hub to the center of the base
+
+### Step 6: Screw a screw set hub to the small base gear
+
+### Step 7: Screw the coupling to the motor plate, then screw the gear assembly on the coupling. Let loose to adjust later.
+### Step 8: Screw the motor to the motor support (holes on the long side), and then screw the support on the base.
+
+### Step 9 (optionnal): Drill holes and install the Open-CR board under the base.
+
+First, we planned to set the micro-controller on the side, but if you want you could drill holes under the robot and install the Open CR under the base.
+
+## Sub-Part 2: Axis 2 - Vertical arm
+### Step 10:
+ 
+### Step 10:
+
+### Step 10:
+### Step 10:
+### Step 10:
 ## Sub-Part 3: Axis 3 - 4 bar mecanism and gripper
 
 ## Sub-Part 4: Motors and electronics
