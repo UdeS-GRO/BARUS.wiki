@@ -55,7 +55,7 @@ You should open BARUS.SLDASM to visualise the final assembly while building the 
 ![](https://i.imgur.com/9RQuwik.png)
 
 ### Step 9 (optionnal): Drill holes and install the Open-CR board under the base.
-![]()
+![](https://i.imgur.com/wCXwgG7.jpg)
 
 First, we planned to set the micro-controller on the side, but if you want you could drill holes under the robot and install the Open CR under the base as there is just enough space for it.
 
@@ -95,7 +95,7 @@ The theets should be not too far, but not too close either. Test the movement tr
 ![](https://i.imgur.com/vHrL4Ze.png)
 
 Optionnaly, we developped a stronger coupler that you can use to replace the standard one. It requires an extra set screw hub and a 2" shaft. Here is a picture of it installed. 
-![]()
+![](https://i.imgur.com/h2eWzCP.jpg)
 
 ## Sub-Part 3: Axis 3 - Four bar mecanism and gripper.
 
@@ -109,7 +109,7 @@ Optionnaly, we developped a stronger coupler that you can use to replace the sta
 ![](https://i.imgur.com/Y8btNFc.png)
 
 ### Step 22: For the lower shaft, slide on each side 6 shaft spacer and one bar with the set screw hub facing outward. Secure the hubs.Then, for the upper shaft, slide 2 shaft spacers, 1 bearing, one bar without a set screw hub, amother bearing, a shaft spacer and, finally, a shaft collar.
-![]()
+![](https://i.imgur.com/YfJCaEM.jpg)
 
 If you followed, it should look like the photo above. Secure the collars and the set screw hub before moving to the next step. It is normal if the upper bars goes left and right on the bearing a little. 
 
@@ -123,7 +123,7 @@ If you followed, it should look like the photo above. Secure the collars and the
 ![]()
 
 ### Step 26:
-![]()
+![](https://i.imgur.com/xhhvB28.jpg)
 
 ### Step 27:
 ![]()
