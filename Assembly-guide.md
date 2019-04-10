@@ -30,64 +30,106 @@ All the laser cut parts used to build the robot fit in 2x 16" x 24" ABS sheets (
 You should open BARUS.SLDASM to visualise the final assembly while building the robot. The glue mentionned in this assembly is ABS cement. You are free to use any other glue, but ABS cement works best. The usual color for this cement is yellow and you will find it in any hardware store that sells piping needs.
 
 ## Sub-Part 1: Axis 1 - Robot base
-### Step 1: Glue 2x hex inside supports per hex side walls and repeat for each 6 hex side walls
+### Step 1: Glue 2x hex inside supports per hex side walls and repeat for each 6 hex side walls.
 ![](https://i.imgur.com/VIjEEI7.png)
 
-### Step 2: Glue all 6 sub-assemblies on the base plate
+### Step 2: Glue all 6 sub-assemblies on the base plate.
 ![](https://i.imgur.com/Vw2N5LH.png)
-### Step 3: Screw one large bearing to the inner side of each hex assemblies
+
+### Step 3: Screw one large bearing to the inner side of each hex assemblies.
 ![](https://i.imgur.com/KFBPIYV.png)
-### Step 4: Glue 4 round plastic puck together. Repeat 4 times, then glue a 4 puck stack to each corners underneath the robot base
+
+### Step 4: Glue 4 round plastic puck together. Repeat 4 times, then glue a 4 puck stack to each corners underneath the robot base.
 ![](https://i.imgur.com/2ThNLif.png)
-### Step 5: Screw one bearing hub to the center of the base
+
+### Step 5: Screw one bearing hub to the center of the base.
 ![](https://i.imgur.com/wBZItcu.png)
-### Step 6: Screw a screw set hub to the small base gear
+
+### Step 6: Screw a screw set hub to the small base gear.
 ![](https://i.imgur.com/bleSjCu.png)
+
 ### Step 7: Screw the coupling to the motor plate, then screw the gear assembly on the coupling.
 ![](https://i.imgur.com/TGgLajC.png)
+
 ### Step 8: Screw the **XL-430** motor to the motor support (holes on the long side), and then screw the support on the base. Let loose to adjust later.
 ![](https://i.imgur.com/9RQuwik.png)
+
 ### Step 9 (optionnal): Drill holes and install the Open-CR board under the base.
 ![]()
+
 First, we planned to set the micro-controller on the side, but if you want you could drill holes under the robot and install the Open CR under the base as there is just enough space for it.
 
 ## Sub-Part 2: Axis 2 - Vertical arm
 
-### Step 10: Glue the two flange with the web
+### Step 10: Glue the two flange with the web.
 ![](https://i.imgur.com/KMnTFk9.png)
 
 Make sure to apply glue on every surfaces who are in contact with each other.
  
-### Step 11: Glue the two shaft support on the flanges
+### Step 11: Glue the two shaft support on the flanges.
 ![](https://i.imgur.com/rQSyV0W.png)
 
-### Step 12: Glue the assembly on the large base gear
+### Step 12: Glue the assembly on the large base gear.
 ![](https://i.imgur.com/5a8dHxP.png)
 
-### Step 13: Screw a screw set hub under the large gear and run a 4" shaft through it. Secure the shaft using the screw on the screw set hub
+### Step 13: Screw a screw set hub under the large gear and run a 4" shaft through it. Secure the shaft using the screw on the screw set hub.
 ![](https://i.imgur.com/hZFMEKe.png)
 
-### Step 14: Attach the two shaft plates on the web to secure the shaft even more and to hide it
+### Step 14: Attach the two shaft plates on the web to secure the shaft even more and to hide it.
 ![](https://i.imgur.com/KeHUGzO.png)
 
-### Step 15: Insert the shaft in the bearing hub at the center of the robot base
+### Step 15: Insert the shaft in the bearing hub at the center of the robot base.
 ![](https://i.imgur.com/u9QKErz.png)
 
-The gear should roll on the 6 large bearings screwed in the hex sides.
+The gear should roll smoothly on the 6 large bearings screwed in the hex sides.
 
-### Step 16: Adjust the base motor support to have a good connexion between the two base gears
+### Step 16: Adjust the base motor support to have a good connexion between the two base gears.
 ![](https://i.imgur.com/HSKOMJF.png)
 
 The theets should be not too far, but not too close either. Test the movement transmission before securing the motor support.
 
-### Step 17: Screw the **XM-430** to the other motor support (holes on the short side) and loosely screw the motor support on the web
+### Step 17: Screw the **XM-430** to the other motor support (holes on the short side) and loosely screw the motor support on the web.
 ![](https://i.imgur.com/geXAyXt.png)
 
-### Step 18: Repeat step 6 and 7 for the smallest gear
+### Step 18: Repeat step 6 and 7 for the smallest gear.
 ![](https://i.imgur.com/vHrL4Ze.png)
 
 Optionnaly, we developped a stronger coupler that you can use to replace the standard one. It requires an extra screw set hub and a 2" shaft. Here is a picture of it installed. 
 ![]()
 
-## Sub-Part 3: Axis 3 - 4 bar mecanism and gripper
+## Sub-Part 3: Axis 3 - Four bar mecanism and gripper.
 
+### Step 19: Screw a screw set hub on the large arm gear and also on two out of the four long bars.
+![]()
+
+### Step 20: Install 4 bearings; one in each shaft holes on the shaft support parts.
+![]()
+
+### Step 21: Slide a 6" shaft in the two shaft holes.
+![]()
+
+### Step 22: For the lower shaft, slide on each side 6 shaft spacer and one bar with the screw set hub facing outward. Secure the hubs.Then, for the upper shaft, slide 2 shaft spacers, 1 bearing, one bar without a screw set hub, amother bearing, a shaft spacer and, finally, a shaft collar.
+![]()
+
+If you followed, it should look like the photo above. Secure the collars and the screw set hub before moving to the next step. It is normal if the upper bars goes left and right on the bearing a little. 
+
+### Step 23: Slide the large arm gear on the shaft above the XM-430 motor. Adjust the gears by sliding the motor support to get the gear theets right. Secure the screw set hub on the large arm gear and the small arm gear .
+![]()
+
+### Step 24: Glue the gripper plate to the two small gripper bars.
+![]()
+
+### Step 25: Screw the gripper aluminium bracket to the gripper plate
+![]()
+
+### Step 26:
+![]()
+
+### Step 27:
+![]()
+
+### Step 28:
+![]()
+
+### Step 29:
+![]()
