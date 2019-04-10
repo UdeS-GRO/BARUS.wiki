@@ -43,9 +43,10 @@ You should open BARUS.SLDASM to visualise the final assembly while building the 
 ![](https://i.imgur.com/wBZItcu.png)
 ### Step 6: Screw a screw set hub to the small base gear
 ![](https://i.imgur.com/bleSjCu.png)
-### Step 7: Screw the coupling to the motor plate, then screw the gear assembly on the coupling. 
-### Step 8: Screw the **XL-430** motor to the motor support (holes on the long side), and then screw the support on the base. Let loose to adjust later.
+### Step 7: Screw the coupling to the motor plate, then screw the gear assembly on the coupling.
 ![](https://i.imgur.com/TGgLajC.png)
+### Step 8: Screw the **XL-430** motor to the motor support (holes on the long side), and then screw the support on the base. Let loose to adjust later.
+![](https://i.imgur.com/9RQuwik.png)
 ### Step 9 (optionnal): Drill holes and install the Open-CR board under the base.
 ![]()
 First, we planned to set the micro-controller on the side, but if you want you could drill holes under the robot and install the Open CR under the base as there is just enough space for it.
