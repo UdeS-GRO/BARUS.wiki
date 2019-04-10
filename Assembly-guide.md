@@ -11,18 +11,21 @@ For the ABS sheets, you may use any color and any texture. In this guide, we wil
 
 ## Sub-Part 2: Printing
 In the project repository, grab the following files located at BARUS\CAD\Blueprints\3D Print:
-* Barus
-* 
-*
-*
+* Coupleur 1
+* Coupleur 2
+* Support moteur 1
+* Support moteur 2
+* Pinces
 
+We suggest you set the filling for the coupling parts to 100% as those pieces are small and won't resist a great load if the infill is too low. That's it!
+ 
 ## Sub-Part 3: Cutting
 In the project repository, grab the following files located at BARUS\CAD\Blueprints\Laser cut:
 
 * BARUS Sheet1.svg
 * BARUS Sheet2.svg
 
-All the laser cut parts used to build the robot fit in 2 16" x 24" ABS sheets. 
+All the laser cut parts used to build the robot fit in 2x 16" x 24" ABS sheets (the second one is half full). Put the .svg files on a USB key and ajust the laser cutting machine parameters before starting the process. We suggest that you start by the second sheet, because it takes less time to cut compared to sheet #1 and you will be able to see if your settings are correctly adjusted. Be sure to double chef is the plastic sheet is correctly placed on the machine bed (must be in the top corner) as there will not be much space left on the outer sides of the sheet. For some of our pieces, the laser did not get trough the 1/4" thickness, so we also suggest to set the laser power accordingly or to set the number of times the laser get over the same area to 2. For the .DXF to .SVG conversion, we used [Inkscape](https://inkscape.org/), a free software used widely for vectorial drawings.
 
 # Part II: Component assembly
 
