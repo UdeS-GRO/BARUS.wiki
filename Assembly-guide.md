@@ -100,13 +100,13 @@ Optionnaly, we developped a stronger coupler that you can use to replace the sta
 ## Sub-Part 3: Axis 3 - Four bar mecanism and gripper.
 
 ### Step 19: Screw a set screw hub on the large arm gear and also on two out of the four long bars.
-![]()
+![](https://i.imgur.com/6eO76ZQ.png)
 
 ### Step 20: Install 4 bearings; one in each shaft holes on the shaft support parts.
-![]()
+![](https://i.imgur.com/NZcHKEC.png)
 
 ### Step 21: Slide a 6" shaft in the two shaft holes.
-![]()
+![](https://i.imgur.com/Y8btNFc.png)
 
 ### Step 22: For the lower shaft, slide on each side 6 shaft spacer and one bar with the set screw hub facing outward. Secure the hubs.Then, for the upper shaft, slide 2 shaft spacers, 1 bearing, one bar without a set screw hub, amother bearing, a shaft spacer and, finally, a shaft collar.
 ![]()
@@ -114,10 +114,10 @@ Optionnaly, we developped a stronger coupler that you can use to replace the sta
 If you followed, it should look like the photo above. Secure the collars and the set screw hub before moving to the next step. It is normal if the upper bars goes left and right on the bearing a little. 
 
 ### Step 23: Slide the large arm gear on the shaft above the XM-430 motor. Adjust the gears by sliding the motor support to get the gear theets right. Secure the set screw hub on the large arm gear and the small arm gear .
-![]()
+![](https://i.imgur.com/rTq2lhR.png)
 
 ### Step 24: Glue the gripper plate to the two small gripper bars.
-![]()
+![](https://i.imgur.com/O0VW2fA.png)
 
 ### Step 25: Screw the gripper aluminium bracket to the gripper plate
 ![]()
