@@ -45,7 +45,7 @@ You should open BARUS.SLDASM to visualise the final assembly while building the 
 ### Step 5: Screw one bearing hub to the center of the base.
 ![](https://i.imgur.com/wBZItcu.png)
 
-### Step 6: Screw a screw set hub to the small base gear.
+### Step 6: Screw a set screw hub to the small base gear.
 ![](https://i.imgur.com/bleSjCu.png)
 
 ### Step 7: Screw the coupling to the motor plate, then screw the gear assembly on the coupling.
@@ -72,7 +72,7 @@ Make sure to apply glue on every surfaces who are in contact with each other.
 ### Step 12: Glue the assembly on the large base gear.
 ![](https://i.imgur.com/5a8dHxP.png)
 
-### Step 13: Screw a screw set hub under the large gear and run a 4" shaft through it. Secure the shaft using the screw on the screw set hub.
+### Step 13: Screw a set screw hub under the large gear and run a 4" shaft through it. Secure the shaft using the screw on the set screw hub.
 ![](https://i.imgur.com/hZFMEKe.png)
 
 ### Step 14: Attach the two shaft plates on the web to secure the shaft even more and to hide it.
@@ -94,12 +94,12 @@ The theets should be not too far, but not too close either. Test the movement tr
 ### Step 18: Repeat step 6 and 7 for the smallest gear.
 ![](https://i.imgur.com/vHrL4Ze.png)
 
-Optionnaly, we developped a stronger coupler that you can use to replace the standard one. It requires an extra screw set hub and a 2" shaft. Here is a picture of it installed. 
+Optionnaly, we developped a stronger coupler that you can use to replace the standard one. It requires an extra set screw hub and a 2" shaft. Here is a picture of it installed. 
 ![]()
 
 ## Sub-Part 3: Axis 3 - Four bar mecanism and gripper.
 
-### Step 19: Screw a screw set hub on the large arm gear and also on two out of the four long bars.
+### Step 19: Screw a set screw hub on the large arm gear and also on two out of the four long bars.
 ![]()
 
 ### Step 20: Install 4 bearings; one in each shaft holes on the shaft support parts.
@@ -108,12 +108,12 @@ Optionnaly, we developped a stronger coupler that you can use to replace the sta
 ### Step 21: Slide a 6" shaft in the two shaft holes.
 ![]()
 
-### Step 22: For the lower shaft, slide on each side 6 shaft spacer and one bar with the screw set hub facing outward. Secure the hubs.Then, for the upper shaft, slide 2 shaft spacers, 1 bearing, one bar without a screw set hub, amother bearing, a shaft spacer and, finally, a shaft collar.
+### Step 22: For the lower shaft, slide on each side 6 shaft spacer and one bar with the set screw hub facing outward. Secure the hubs.Then, for the upper shaft, slide 2 shaft spacers, 1 bearing, one bar without a set screw hub, amother bearing, a shaft spacer and, finally, a shaft collar.
 ![]()
 
-If you followed, it should look like the photo above. Secure the collars and the screw set hub before moving to the next step. It is normal if the upper bars goes left and right on the bearing a little. 
+If you followed, it should look like the photo above. Secure the collars and the set screw hub before moving to the next step. It is normal if the upper bars goes left and right on the bearing a little. 
 
-### Step 23: Slide the large arm gear on the shaft above the XM-430 motor. Adjust the gears by sliding the motor support to get the gear theets right. Secure the screw set hub on the large arm gear and the small arm gear .
+### Step 23: Slide the large arm gear on the shaft above the XM-430 motor. Adjust the gears by sliding the motor support to get the gear theets right. Secure the set screw hub on the large arm gear and the small arm gear .
 ![]()
 
 ### Step 24: Glue the gripper plate to the two small gripper bars.
