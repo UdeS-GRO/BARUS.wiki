@@ -4,11 +4,13 @@ BARUS BOM
 
 **SCREWS**
 
-x00 | 3/4" x 6-32 Zinc Plated Socket Head Cap Screw
+x44 | 3/4" x 6-32 Zinc Plated Socket Head Cap Screw
 
-x00 | 6-32 Hex Nuts
+x04 | 1/2" x 6-32 Zinc Plated Socket Head Cap Scre
 
-x00 | 1/4" Shafting & Tubing Spacer (P/N 633104)
+48x | 6-32 Hex Nuts
+
+x34 | 1/4" Shafting & Tubing Spacer (P/N 633104)
 
 **MECHANICAL HARDWARE**
 
@@ -16,7 +18,9 @@ x02 | 16" x 24" x 1/4" ABS Sheet (can be substituted with acrylic/plexiglass)
 
 x01 | PLA 3d Printer Filament 
 
-x00 | 1/4" x 4" Stainless Steel D-shaft (P/N 634068)
+x04 | 1/4" x 4" Stainless Steel D-shaft (P/N 634068)
+
+x02 | 1/4" x 4" Stainless Steel D-shaft (P/N 634068)
 
 x00 | 1/4" Bore Set Screw Hub (P/N 545548)
 
