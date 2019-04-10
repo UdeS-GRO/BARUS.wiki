@@ -22,27 +22,19 @@ x04 | 1/4" x 4" Stainless Steel D-shaft (P/N 634068)
 
 x02 | 1/4" x 4" Stainless Steel D-shaft (P/N 634068)
 
-x00 | 1/4" Bore Set Screw Hub (P/N 545548)
+x07 | 1/4" Bore Set Screw Hub (P/N 545548)
 
-x00 | 90 Degree Single Angle Channel Bracket (P/N 585424)
+x01 | 90 Degree Single Angle Channel Bracket (P/N 585424)
 
-x00 | 1/4" ID x 1/2" OD Flanged Ball Bearing (P/N 535198)
+x20 | 1/4" ID x 1/2" OD Flanged Ball Bearing (P/N 535198)
 
-x00 | 1/4" Set Screw Collar (P/N 6432K12)
+x06 | 1/4" Set Screw Collar (P/N 6432K12)
 
-x00 | Dual Ball Bearing Hub (P/N 545444)
+x01 | Dual Ball Bearing Hub (P/N 545444)
 
-x00 | Parallel Gripper Kit A (P/N 637092)
+x01 | Parallel Gripper Kit A (P/N 637092)
 
 x06 | 0.3750" ID x 0.8750" OD Double Sealed Radial Ball Bearing (P/N 1604-2RS) 
-
-x00 | 0000000
-
-x00 | 0000000
-
-x00 | 0000000
-
-x00 | 0000000
 
 **ELECTRONICS**
 
@@ -58,12 +50,16 @@ x01 | 12V 7.5A Power Supply
 
 **TOOLS AND MISC**
 
-x00 | 0000000
+x01 | 500mL ABS Cement (yellow)
 
-x00 | 0000000
+x15 | Cotton swabs (for the cement applying)
 
-x00 | 0000000
+x01 | Allen key set (metric)
 
-x00 | 0000000
+x01 | Screwdriver
 
-x00 | 0000000
+x01 | Latex glove pair (optionnal if you don't care about getting cement on your hands)
+
+x10 | Generic multithreaded electrical wire
+
+x01 | Mechanical valve system (suggestion: https://www.amazon.co.uk/Rotary-Bottle-Stand-drinkstuff-Dispenser/dp/B003TSK9G0)
