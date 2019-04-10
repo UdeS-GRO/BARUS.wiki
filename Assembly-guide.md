@@ -55,6 +55,7 @@ First, we planned to set the micro-controller on the side, but if you want you c
 
 ### Step 10: Glue the two flange with the web
 ![](https://i.imgur.com/KMnTFk9.png)
+
 Make sure to apply glue on every surfaces who are in contact with each other.
  
 ### Step 11: Glue the two shaft support on the flanges
@@ -62,24 +63,31 @@ Make sure to apply glue on every surfaces who are in contact with each other.
 
 ### Step 12: Glue the assembly on the large base gear
 ![](https://i.imgur.com/5a8dHxP.png)
+
 ### Step 13: Screw a screw set hub under the large gear and run a 4" shaft through it. Secure the shaft using the screw on the screw set hub
 ![](https://i.imgur.com/hZFMEKe.png)
 
 ### Step 14: Attach the two shaft plates on the web to secure the shaft even more and to hide it
 ![](https://i.imgur.com/KeHUGzO.png)
+
 ### Step 15: Insert the shaft in the bearing hub at the center of the robot base
 ![](https://i.imgur.com/u9QKErz.png)
+
 The gear should roll on the 6 large bearings screwed in the hex sides.
 
 ### Step 16: Adjust the base motor support to have a good connexion between the two base gears
 ![](https://i.imgur.com/HSKOMJF.png)
+
 The theets should be not too far, but not too close either. Test the movement transmission before securing the motor support.
 
 ### Step 17: Screw the **XM-430** to the other motor support (holes on the short side) and loosely screw the motor support on the web
 ![](https://i.imgur.com/geXAyXt.png)
+
 ### Step 18: Repeat step 6 and 7 for the smallest gear
 ![](https://i.imgur.com/vHrL4Ze.png)
+
 Optionnaly, we developped a stronger coupler that you can use to replace the standard one. It requires an extra screw set hub and a 2" shaft. Here is a picture of it installed. 
 ![]()
+
 ## Sub-Part 3: Axis 3 - 4 bar mecanism and gripper
 
