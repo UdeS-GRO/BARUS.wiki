@@ -1,5 +1,4 @@
 # Part I: Component fabrication
-In this section, we will discuss the steps required to 
 ## Sub-Part 1: Material
 To craft the parts to assemble the robot bartender, you will need the following:
 
@@ -41,12 +40,12 @@ You should open BARUS.SLDASM to visualise the final assembly while building the 
 ### Step 4: Glue 4 round plastic puck together. Repeat 4 times, then glue a 4 puck stack to each corners underneath the robot base
 ![](https://i.imgur.com/2ThNLif.png)
 ### Step 5: Screw one bearing hub to the center of the base
-![]()
+![](https://i.imgur.com/wBZItcu.png)
 ### Step 6: Screw a screw set hub to the small base gear
-![]()
-### Step 7: Screw the coupling to the motor plate, then screw the gear assembly on the coupling. Let loose to adjust later.
-### Step 8: Screw the **XL-430** motor to the motor support (holes on the long side), and then screw the support on the base.
-![]()
+![](https://i.imgur.com/bleSjCu.png)
+### Step 7: Screw the coupling to the motor plate, then screw the gear assembly on the coupling. 
+### Step 8: Screw the **XL-430** motor to the motor support (holes on the long side), and then screw the support on the base. Let loose to adjust later.
+![](https://i.imgur.com/TGgLajC.png)
 ### Step 9 (optionnal): Drill holes and install the Open-CR board under the base.
 ![]()
 First, we planned to set the micro-controller on the side, but if you want you could drill holes under the robot and install the Open CR under the base as there is just enough space for it.
