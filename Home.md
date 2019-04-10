@@ -29,10 +29,6 @@ Our project is fully open source. You will find in this repository our **code** 
 
    This code is for the OpenCR board.
 
-* Barus_Rpi_Code:
-
-   This code was initially used on a raspberry pi, but now everything is made for a PC. This folder is not useful anymore.
-
 * Barus_Computer_Code:
 
    This folder contains everything needed to run the PC part of the project. It includes the communication, the interface, the motors' control and many other functionalities.
