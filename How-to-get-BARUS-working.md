@@ -1,0 +1,3 @@
+The title says it all...
+
+# 1. Get all the files on your computer
