@@ -21,4 +21,7 @@ With your Python IDE, run the interface: _BARUS -> BARUS_CODE -> BARUS_COMPUTER_
 **Note: The interface will not run if the Open CR is not connected to the computer.**
 
 ## 6. Enjoy your drinks!
-Move the robot and create new recipes! Have fun and remember: don't drink and drive!
+Move the robot and create new recipes! **Have fun and remember: don't drink and drive!**
+
+## Also...
+_This tutorial was written without assuming that everyone had the same setup. Originally, the Python code was written with PyCharm under Windows 10. If you have any problems, feel free to leave an issue so that everyone can learn._
