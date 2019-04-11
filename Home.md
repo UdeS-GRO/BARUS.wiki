@@ -7,6 +7,8 @@ This is an open source project realized by students at the bachelor's degree in 
 
 The project involves designing a **bartender robot to prepare drinks at parties**!
 
+[![BARUS Bartender robot in action!](https://j.gifs.com/5Q7YKB.gif)](https://www.youtube.com/watch?v=EeGMNpaDjvI&feature=youtu.be)
+
 Our project is fully open source. You will find in this repository our **code** and the **3D modeling** of the robot in SolidWorks format.
 
 **Material used** for this project:
