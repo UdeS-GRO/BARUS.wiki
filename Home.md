@@ -9,7 +9,7 @@ The project involves designing a **bartender robot to prepare drinks at parties*
 
 [![BARUS Bartender robot in action!](https://j.gifs.com/5Q7YKB.gif)](https://www.youtube.com/watch?v=EeGMNpaDjvI&feature=youtu.be)
 
-Watch the full video on Youtube! : https://youtu.be/EeGMNpaDjvI 
+**Watch the full video on Youtube!** : https://youtu.be/EeGMNpaDjvI 
 
 Our project is fully open source. You will find in this repository our **code** and the **3D modeling** of the robot in SolidWorks format.
 
