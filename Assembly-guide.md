@@ -3,10 +3,10 @@
 To craft the parts to assemble the robot bartender, you will need the following:
 
 * **Access** to a laser cutting machine
-* **Access** to a 3D printer and an appropriate filament like PLA or ABS (about 000g will be needed for this project)
+* **Access** to a 3D printer and an appropriate filament like PLA or ABS (about 80g will be needed for this project)
 * **2x** 16" x 24" x 1/4" ABS sheets (alternatively, you can use acrylic/plexiglass, which is better, but expensive)
 
-For the ABS sheets, you may use any color and any texture. In this guide, we will use black textured ABS. If you struggle to find 16" x 24" sheets, you can always use a bigger one that fit on your laser cutting machine. If you decide to use smaller sheets, you will need to manually add all the laser cut parts to new drawings to accomodate their size.
+For the ABS sheets, you may use any color and any texture. In this guide, we will use black textured ABS. If you struggle to find 16" x 24" sheets, you can always use a bigger one that fits on your laser cutting machine. If you decide to use smaller sheets, you will need to manually add all the laser cut parts to new drawings to accomodate their size.
 
 ## Sub-Part 2: Printing
 In the project repository, grab the following files located at BARUS\CAD\Blueprints\3D Print and slice them:
