@@ -126,11 +126,3 @@ If you followed the instructions correctly, it should look like the photo above.
 ### Step 26:
 ![](https://i.imgur.com/xhhvB28.jpg)
 
-### Step 27:
-![]()
-
-### Step 28:
-![]()
-
-### Step 29:
-![]()
